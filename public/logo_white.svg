@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240">
+  <rect width="120" height="120" rx="20" fill="#ffffff" />
+  <g fill="#111" font-family="Cabin, sans-serif" font-weight="700">
+    <text x="50%" y="55%" font-size="28" text-anchor="middle" fill="#111">CF</text>
+  </g>
+  <g>
+    <circle cx="30" cy="30" r="8" fill="#ff7a00" opacity="0.95" />
+    <rect x="72" y="72" width="16" height="16" rx="3" fill="#ff7a00" opacity="0.95" />
+  </g>
+</svg>

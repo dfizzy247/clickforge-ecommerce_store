@@ -1,0 +1,8 @@
+
+:root{
+  --cf-primary: #0b7cff;
+  --cf-accent: #00ff99;
+  --cf-text: #0b1b2b;
+  --cf-bg: #ffffff;
+}
+.btn-clickforge { background: var(--cf-primary); color: white; border-radius:8px; padding:8px 12px; }
