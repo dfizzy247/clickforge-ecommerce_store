@@ -1,9 +1,7 @@
 # ClickForge — Forked from Ecommerce-AwesomeGear
 
 This repo is an adapted copy of the original project, rebranded for ClickForge.
-Changes include:
 - Branding replacements to 'ClickForge'
-- Added logo at `public/logo-clickforge.svg`
 - Theme CSS at `styles/clickforge-theme.css`
 - package.json name changed to 'clickforge-store'
 
