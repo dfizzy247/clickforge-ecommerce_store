@@ -1,4 +1,4 @@
-# ClickForge — Forked from Ecommerce-AwesomeGear
+# ClickForge Ecommerce
 
 This repo is an adapted copy of the original project, rebranded for ClickForge.
 - Branding replacements to 'ClickForge'
